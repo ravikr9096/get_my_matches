@@ -1,0 +1,31 @@
+match_id,match_type,team_a,team_b,status,match_start_time,city_name,ground_name,tournament_name,overs,match_inning
+23769620,Limited Overs,Fresco Titans,Sector 137 hustler,live,2026-04-07T14:09:32.000Z,Noida,The Oval Cricket Ground 2,The Oval League,20,1
+23765207,Limited Overs,Retribution Brotherhood,UK United CC,upcoming,2026-04-10T13:30:00.000Z,Noida,The Oval Cricket Ground 1,The Oval League,20,1
+23764879,Limited Overs,Spartan Kings XI,Delhi Dominatrix,upcoming,2026-04-11T01:15:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23478267,Limited Overs,Indian Warriors,SFCC Noida Knights,upcoming,2026-04-11T10:30:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premiere League - S4,20,1
+23479851,Limited Overs,OASIS CRICKET CLUB (OCC),Red Blue Cricket Club (Gaur Grandeur),upcoming,2026-04-11T14:15:54.000Z,Noida,The Oval Cricket Ground 1,The Oval Premiere League - S8,20,1
+23724984,Limited Overs,Spartan Kings XI,Indian Smashers Club,upcoming,2026-04-11T14:30:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23674815,Limited Overs,Noida Colts,CRICKET TIGERS,upcoming,2026-04-12T01:15:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 10 (Sunday Edition),20,1
+23749376,Limited Overs,Thunder strikers,Challengers,upcoming,2026-04-12T01:15:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 10 (Sunday Edition),20,1
+23753198,Limited Overs,Mountain Strikers,ELEVENN ACES,upcoming,2026-04-12T05:00:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 14 (Sunday Edition),20,1
+23752552,Limited Overs,G.O.A.T X1,Storm Hitters,upcoming,2026-04-12T13:30:53.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23749548,Limited Overs,DHURANDARS,Kings Cricket Club,upcoming,2026-04-19T01:15:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premiere League- S5,20,1
+23543306,Limited Overs,Royal Cricket Club(RCC),ONE X1,past,2026-04-05T13:00:44.000Z,Noida,The Oval Cricket Ground 1,Oval Premiere League Season 15,20,1
+23552807,Limited Overs,Blackcaps,SFCC Noida Knights,past,2026-04-05T12:05:00.000Z,Noida,The Oval Cricket Ground 2,Knights Of The Pitch,20,1
+22758391,Limited Overs,OASIS CRICKET CLUB (OCC),NOIDA FALCONS,past,2026-04-05T09:15:33.000Z,Noida,The Oval Cricket Ground 1,The Oval Premiere League - S2,20,1
+23716481,Limited Overs,Lets Rock (Bankers XI),Challengers,past,2026-04-05T08:43:28.000Z,Noida,The Oval Cricket Ground 2,The Oval League,20,1
+23714174,Limited Overs,G.O.A.T X1,New Age Warriors,past,2026-04-05T07:36:57.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23714155,Limited Overs,New Age Warriors,Indian Smashers Club,past,2026-04-05T07:36:49.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23714094,Limited Overs,New Age Warriors,DHURANDARS,past,2026-04-05T07:36:39.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23714056,Limited Overs,Spartan Kings XI,New Age Warriors,past,2026-04-05T07:36:29.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23714036,Limited Overs,New Age Warriors,The Eleven Fighting,past,2026-04-05T07:36:05.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 12,20,1
+23709367,Limited Overs,Cognizant Cricket Team,Rudra XI,past,2026-04-05T05:51:55.000Z,Noida,The Oval Cricket Ground 1,The Oval League,20,1
+23565109,Limited Overs,Cosco 11 Club,Super Kings Cricket 11,past,2026-04-05T05:00:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 14 (Sunday Edition),20,1
+23674718,Limited Overs,The Invincible,old lions 11,past,2026-04-05T01:32:23.000Z,Noida,The Oval Cricket Ground 1,The Oval League,20,1
+23682635,Limited Overs,Shalimar Cricket Club Shahdra,Fresco Titans,past,2026-04-04T14:48:00.000Z,Noida,The Oval Cricket Ground 2,The Oval League,20,1
+23682246,Limited Overs,Team Yogi,Spartan Kings XI,past,2026-04-04T14:42:00.000Z,Noida,The Oval Cricket Ground 1,The Oval League,20,1
+23677683,Limited Overs,Residential Warriors,Commercial Warriors,past,2026-04-04T11:38:54.000Z,Noida,The Oval Cricket Ground 2,The Oval League,20,1
+23540576,Limited Overs,Avengers Noida,Night Riderz,past,2026-04-04T10:53:00.000Z,Noida,The Oval Cricket Ground 1,The Oval Premiere League - S4,20,1
+23580355,Limited Overs,Masters of Tracks,Noida Colts,past,2026-04-04T08:10:00.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 10 (Sunday Edition),20,1
+23523266,Limited Overs,Mighty Demons,East Delhi Dynamos,past,2026-04-04T02:04:23.000Z,Noida,The Oval Cricket Ground 2,The Oval Premier League Season 9 (Saturday Edition),20,1
+23621691,Limited Overs,Sam Sport Academy Senior,TNM Cricket Academy,past,2026-04-03T05:31:19.000Z,Noida,The Oval Cricket Ground 1,Under 16 Oval Cricket Tournament (Season - 1),35,1
